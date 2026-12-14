@@ -13,7 +13,7 @@ TCTAF (Tide-aware Cross-modal Temporal Alignment and Fusion) performs pixel-wise
 - **Window-based cross-modal fusion module (WCFM)** combines the aligned MSI and SAR features within local windows.
 - **Tide-aware branch (TAB)** selects low- and high-tide MSI observations using LTideI and mNDWI, encodes their composites and spectral difference, and supplies tidal features to the decoder.
 
-![TCTAF architecture](../assets/tctaf_architecture.png)
+![TCTAF architecture](assets/tctaf_architecture.png)
 
 *Figure 1. TCTAF architecture: (a) temporal alignment, (b) spatio-temporal-spectral encoder and cross-modal fusion, (c) tide-aware feature extraction, and (d) multiscale decoder.*
 
